@@ -1,1 +1,2 @@
 First line to file.txt
+Second line to file.txt
